@@ -1,0 +1,18 @@
+# Ignore compiled Java classes
+*.class
+
+# Ignore output/build directories
+/out/
+/bin/
+/target/
+
+# IDE files (IntelliJ IDEA)
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
